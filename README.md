@@ -1,0 +1,2 @@
+# lucy-bot
+discord-bot
